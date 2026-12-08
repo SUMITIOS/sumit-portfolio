@@ -25,16 +25,16 @@
   cursor: pointer;
   font: inherit;
   font-weight: 600;
-  box-shadow: 0 2px 6px rgba(44, 62, 80, 0.15);
+  box-shadow: 0 4px 12px rgba(44, 62, 80, 0.2);
   transition: background-color 0.16s ease, transform 0.16s ease;
 }
 
 .readerButton {
-  background: #8e44ad;
+  background: #3498db;
 }
 
 .stopButton {
-  background: #566573;
+  background: #3498db;
 }
 
 .readerButton svg,
@@ -70,12 +70,10 @@
   transform: translate(0, -50%);
 }
 
-.readerButton:hover:not(:disabled) {
-  background: #7d3c98;
-}
-
+.readerButton:hover:not(:disabled),
 .stopButton:hover {
-  background: #3f4d5a;
+  background: #2980b9;
+  transform: translateY(-1px);
 }
 
 .readerButton:disabled {
@@ -85,7 +83,7 @@
 
 .readerButton:focus-visible,
 .stopButton:focus-visible {
-  outline: 3px solid #d7bde2;
+  outline: 3px solid #85c1e9;
   outline-offset: 2px;
 }
 
@@ -101,13 +99,5 @@
   .stopButton {
     width: 3rem;
     height: 3rem;
-  }
-}
-
-@media (hover: none), (pointer: coarse) {
-  .readerButton span,
-  .stopButton span {
-    opacity: 1;
-    transform: translate(0, -50%);
   }
 }

@@ -5,14 +5,14 @@
   height: 3.25rem;
   align-items: center;
   justify-content: center;
-  background-color: #27ae60;
+  background-color: #3498db;
   color: #fff;
   border-radius: 50%;
   text-decoration: none;
   font: inherit;
   font-weight: 600;
   box-shadow: 0 4px 12px rgba(44, 62, 80, 0.2);
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: background-color 0.16s ease, transform 0.16s ease;
 }
 
 .resumeButton svg {
@@ -46,12 +46,12 @@
 }
 
 .resumeButton:hover {
-  background-color: #219150;
+  background-color: #2980b9;
   transform: translateY(-1px);
 }
 
 .resumeButton:focus-visible {
-  outline: 3px solid #a9dfbf;
+  outline: 3px solid #85c1e9;
   outline-offset: 2px;
 }
 
@@ -59,12 +59,5 @@
   .resumeButton {
     width: 3rem;
     height: 3rem;
-  }
-}
-
-@media (hover: none), (pointer: coarse) {
-  .resumeLabel {
-    opacity: 1;
-    transform: translate(0, -50%);
   }
 }
